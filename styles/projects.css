@@ -276,7 +276,7 @@
 }
 
 .proof-tag-result {
-  color: #38bdf8;
+  color: #ffffff;
 }
 
 .proof-row strong {
@@ -564,8 +564,8 @@
 
 /* Result & Business Impact Box */
 .drawer-result-callout {
-  background: linear-gradient(135deg, rgba(14, 165, 233, 0.12), rgba(20, 23, 31, 0.95));
-  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-card);
   border-radius: var(--radius-md);
   padding: 18px 22px;
   display: flex;
@@ -578,7 +578,7 @@
   font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 700;
-  color: #38bdf8;
+  color: #ffffff;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   display: flex;
@@ -648,7 +648,7 @@
 
 .arch-cell-header::before {
   content: "•";
-  color: #38bdf8;
+  color: #ffffff;
   font-size: 1rem;
 }
 

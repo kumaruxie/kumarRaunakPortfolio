@@ -1,318 +1,359 @@
 /**
- * Kumar Raunak - Curated Production Projects (Top Polished Client Works)
- * Full-Stack Systems Developer & Business Automation Architect
- * 
- * Each case study is structured around:
- * Problem -> What was Built -> My Role -> Full-Stack Architecture -> Measurable Result
+ * Kumar Raunak - Client Work & Systems
+ * Focus: GoHighLevel CRM, Meta Ads Lead Generation, Automated Follow-Ups & High-Ticket Funnels
  */
 
 const portfolioProjects = [
   {
-    id: "financial-fitness-app",
-    title: "Your Wealth Compass — Finance Fitness",
-    subtitle: "Personalized Wealth Gap Analysis & Retirement SaaS",
-    category: "fullstack",
-    categoryLabel: "Full-Stack SaaS",
-    badge: "Production SaaS",
-    metricBadge: "100% Automated Assessment",
-    image: "assets/projects/financial-fitness-app.jpg?v=6",
-    shortDesc: "Interactive client financial fitness SaaS converting complex multi-decade compounding math into an intuitive 5-stage visual roadmap with instant advisor CRM dispatch.",
-    liveUrl: "https://www.finfit.apkacoach.com/",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "Financial advisory prospects faced high friction and confusion when evaluating their net worth and retirement goals through cumbersome spreadsheets. Advisors suffered a 70%+ pre-consultation abandonment rate because clients could not visualize their real compounding deficits or milestone timelines.",
-    
-    whatBuilt: "A responsive single-page SaaS calculation engine featuring dynamic mathematical projection curves (Today -> Dream House -> Child Higher Education -> Marriage -> Retirement), real-time deficit flags, personalized financial health scoring, and instant booking synchronization.",
-    
-    role: "Full-Stack Developer & Algorithm Engineer",
-    roleScope: "Sole architecture of the client-side compounding engine, state machine, payload validation, REST API synchronization, and mobile-responsive conversion UX.",
-    
-    fullStackDetails: {
-      authSecurity: "Session-bound CSRF-protected payload transmission with client-side field encryption for sensitive financial inputs.",
-      databaseData: "Normalized data model structuring multi-asset cashflows, inflation-adjusted projections, and milestone goals synced to advisor database.",
-      apiValidation: "Strict input sanitization and schema validation preventing edge-case calculation errors; asynchronous webhook dispatch to back-office endpoints.",
-      performanceDeployment: "Edge-hosted on Vercel with zero external layout shifts (CLS < 0.02), sub-600ms Time to Interactive, and offline-resilient form state caching."
-    },
-    
-    measurableResult: "Automated 100% of the previously manual 45-minute intake evaluation process. Reduced prospect onboarding drop-off by over 50% while delivering pre-calculated risk profiles directly into advisor dashboards before consultations.",
-    
-    keyHighlights: [
-      "Custom compounding & inflation algorithms computing real-time milestone deficits",
-      "Interactive 5-stage progressive disclosure onboarding with zero mathematical latency",
-      "Automatic financial health classification (Low Risk / Moderate / High Deficit)",
-      "Instant 2-way data handoff to advisor back-office CRM via secure REST webhooks"
+    id: "brit-institute",
+    title: "Brit Institute — Krishna Gaur Personality School",
+    subtitle: "Meta Ads + Webinar Funnel + GoHighLevel WhatsApp Automation",
+    clientStatus: "Ongoing Client",
+    category: "ongoing",
+    categoryLabel: "Meta Ads & GoHighLevel",
+    image: "assets/projects/brit-institute-webinar.jpg",
+    galleryImages: [
+      {
+        src: "assets/projects/brit-institute-webinar.jpg",
+        caption: "2-Day Live Webinar registration landing page for working professionals"
+      },
+      {
+        src: "assets/projects/brit-institute-cta.jpg",
+        caption: "Conversion CTA section routing WhatsApp joining links automatically"
+      },
+      {
+        src: "assets/projects/meta-ads-brit-english.jpg",
+        caption: "Meta Ads Manager: WEBINAR | ASR campaign — 391 Leads at ₹9.82 Cost Per Lead (₹3,838.22 spent, 64,609 impressions)"
+      },
+      {
+        src: "assets/projects/ghl-zinocrm-workflows.jpg",
+        caption: "GoHighLevel (ZinoCRM) published workflows: MA | WEBINAR (411 enrolled) & Webinar confirmed (132 enrolled)"
+      }
     ],
-    techStack: ["React", "JavaScript (ES6+)", "Mathematical Modeling", "REST APIs", "Vercel", "Tailwind CSS"],
-    roleTitle: "Full-Stack Web Developer"
+    shortDesc: "Managing Meta Ads webinar campaigns, GoHighLevel (ZinoCRM) workflows, and automated WhatsApp follow-up sequences converting cold leads into live webinar attendees and high-ticket enrollments.",
+    liveUrl: "https://www.brit.institute/",
+
+    problemSolved: "Working professionals needed to be captured at low cost via paid ads and consistently reminded to attend the 2-day live spoken English webinar before receiving the high-ticket program pitch.",
+
+    whatBuilt: "Built and manage the end-to-end acquisition system: Meta Ads webinar lead campaigns, VSL webinar registration funnel, GoHighLevel (ZinoCRM) automated workflows (MA | WEBINAR, Webinar confirmed), and automated WhatsApp link delivery & follow-ups.",
+
+    role: "CRM Automation & Meta Ads Specialist",
+    roleScope: "Primary responsibility is running Meta Ads lead generation campaigns, managing GoHighLevel (ZinoCRM) automation workflows, tracking lead inflow, and ensuring high webinar attendance for high-ticket closing.",
+
+    systemBreakdown: {
+      trafficAds: "Meta Ads Manager (WEBINAR | ASR & ebook test campaigns) delivering 391 leads at ₹9.82 CPL across 40,972 reach.",
+      crmPipeline: "GoHighLevel (ZinoCRM) sub-account setup with Opportunities, Contacts, Calendars, and WhatsApp (WAGHL) integration.",
+      automationWorkflows: "Published automated workflows: MA | WEBINAR (411 enrolled, 36 active) and Webinar confirmed (132 enrolled).",
+      conversionFlow: "Free 2-Day Live Webinar entry -> Automated WhatsApp joining links & reminders -> High-ticket program pitch."
+    },
+
+    measurableResult: "391 leads generated at ₹9.82 per lead on Meta Ads and 411+ contacts enrolled inside automated GoHighLevel webinar follow-up workflows.",
+
+    keyHighlights: [
+      "Meta Ads campaign management generating 391 leads at ₹9.82 CPL (₹3,838.22 ad spend)",
+      "GoHighLevel (ZinoCRM) workflow automation with 411 total enrolled in MA | WEBINAR",
+      "Automated WhatsApp joining link delivery and confirmation sequences (132 enrolled)",
+      "Lead monitoring, ad optimization, and high-ticket webinar pipeline support"
+    ],
+    toolsUsed: ["Meta Ads Manager", "GoHighLevel (ZinoCRM)", "WhatsApp Automation", "Webinar Funnels", "Lead Management"]
   },
   {
-    id: "financial-fitness-admin",
-    title: "Finance Fitness Admin CRM & Dashboard",
-    subtitle: "Back-Office Lead Pipeline & Advisor Analytics Portal",
-    category: "crm",
-    categoryLabel: "CRM & Dashboards",
-    badge: "Admin & CRM",
-    metricBadge: "Real-Time Pipeline Sync",
-    image: "assets/projects/financial-fitness-admin.jpg?v=6",
-    shortDesc: "Centralized administrative portal enabling financial advisors to track client submissions in real-time, inspect deficit breakdowns, and manage high-value advisory pipelines.",
-    liveUrl: "https://www.finfit.apkacoach.com/adm",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "Financial advisors lost track of prospective client assessments scattered across disconnected email threads and form exports. Without centralized risk categorization or instant calculation inspection, advisors were unprepared during initial discovery calls.",
-    
-    whatBuilt: "A mission-critical back-office CRM portal with authenticated advisor access, live incoming lead feed, real-time health score categorization, comprehensive assessment inspector modals, and lead pipeline stage management.",
-    
-    role: "Full-Stack & CRM Developer",
-    roleScope: "End-to-end engineering of the authentication flow, client data tables, reactive search/filtering indices, modal calculation inspector, and backend status persistence.",
-    
-    fullStackDetails: {
-      authSecurity: "Role-Based Access Control (RBAC) with protected administrative routes, secure credential verification, and token session persistence.",
-      databaseData: "Relational client records linking financial assessment scores, timestamped user inputs, milestone targets, and advisor consultation notes.",
-      apiValidation: "Optimized server query patterns with debounce filtering, optimistic UI updates, and atomic status transitions (New -> Contacted -> Scheduled -> Closed).",
-      performanceDeployment: "Built with Vite & React for rapid internal execution, sub-second table filtering across hundreds of records, and instant modal hydration."
-    },
-    
-    measurableResult: "Centralized 100% of incoming assessment submissions into a unified single pane of glass. Slashed advisor prep time from 20 minutes to under 60 seconds per consultation with automated deficit highlights.",
-    
-    keyHighlights: [
-      "Real-time incoming lead feed with automated deficit risk badging",
-      "Interactive modal inspector dissecting raw client milestone calculations",
-      "Instant client search, multi-column sorting, and stage progression pipeline",
-      "Zero manual spreadsheet maintenance across the entire advisory team"
+    id: "sunny-academy",
+    title: "Sunny Gupta Academy — 90-Day Guided System",
+    subtitle: "Entry Offer Funnel + Meta Ads & GoHighLevel Lead Management",
+    clientStatus: "Ongoing Client",
+    category: "ongoing",
+    categoryLabel: "Meta Ads & CRM",
+    image: "assets/projects/sunny-academy.jpg",
+    galleryImages: [
+      {
+        src: "assets/projects/sunny-academy.jpg",
+        caption: "90-Day Guided Handwriting & Presentation System funnel (₹2,999 entry offer)"
+      }
     ],
-    techStack: ["React", "TypeScript", "Admin Dashboards", "Role-Based Auth", "REST APIs", "Data Pipelines"],
-    roleTitle: "Full-Stack & CRM Developer"
+    shortDesc: "Running Meta Ads for a ₹2,999 90-Day Guided System targeting Indian school parents—paired with GoHighLevel CRM lead tracking and automated follow-up workflows.",
+    liveUrl: "https://kumaruxie.github.io/sunnyacedemy/",
+
+    problemSolved: "Parents needed a clear, trust-backed entry offer with low friction before committing to longer-term academic coaching, while incoming leads from ads needed organized CRM tracking.",
+
+    whatBuilt: "Structured the direct-enrollment entry offer funnel (₹2,999 with 2X guarantee), connected Meta Ads lead generation campaigns, and manage GoHighLevel CRM lead capture and follow-up sequences.",
+
+    role: "Meta Ads & CRM Operations Specialist",
+    roleScope: "Managing Meta Ads campaigns, incoming parent lead pipelines, automated CRM follow-ups, and conversion flow optimization.",
+
+    systemBreakdown: {
+      trafficAds: "Meta Ads campaigns targeting parents of Classes 1–10 students across India.",
+      crmPipeline: "Structured CRM lead tracking capturing inquiries, enrollment status, and parent follow-up stages.",
+      automationWorkflows: "Automated follow-up sequences nurturing undecided parents toward enrollment and upsell paths.",
+      conversionFlow: "Direct entry offer (₹2,999) + trust guarantees -> Parent lead capture -> Ongoing coaching conversion."
+    },
+
+    measurableResult: "Consistent Meta Ads lead inflow managed through structured GoHighLevel CRM pipelines and follow-up workflows.",
+
+    keyHighlights: [
+      "Meta Ads campaign management driving consistent parent inquiries",
+      "Direct-selling entry offer structured around clear outcomes and 2X guarantee",
+      "GoHighLevel CRM lead organization and automated parent follow-up sequences",
+      "Continuous ad monitoring and conversion tracking"
+    ],
+    toolsUsed: ["Meta Ads", "GoHighLevel CRM", "Direct-Selling Funnel", "Lead Follow-Ups", "Conversion Tracking"]
   },
   {
-    id: "crowd-therapy",
-    title: "Crowd Therapy — Safe Space Circles",
-    subtitle: "Guided Conversation Circles & High-Intent Waitlist Platform",
-    category: "booking",
-    categoryLabel: "Community & Booking Portal",
-    badge: "Live Community Platform",
-    metricBadge: "High-Intent Waitlist Flow",
-    image: "assets/projects/crowd-therapy.png?v=6",
-    shortDesc: "Distraction-free community experience for guided conversation circles, engineered with intimate editorial storytelling, tea-session scheduling, and frictionless waitlist onboarding.",
-    liveUrl: "https://kumaruxie.github.io/crowdtherapy-2.0/",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "Urban professionals facing digital fatigue and superficial networking struggled to find authentic, distraction-free third places. Traditional social apps created high anxiety and friction, leading to poor turnout for real-world guided gatherings.",
-    
-    whatBuilt: "A serene, psychology-anchored web experience featuring warm editorial visual rhythm, session mechanics walkthrough (tea served, phone-free zone, 15-seat caps), interactive FAQ modules, and a high-conversion waitlist capture pipeline.",
-    
-    role: "Lead Frontend & Experience Architect",
-    roleScope: "Engineered the responsive frontend architecture, typography hierarchy, interactive session breakdown, micro-animations, and frictionless waitlist capture pipeline.",
-    
-    fullStackDetails: {
-      authSecurity: "Client-side sanitization and honeypot validation on waitlist submissions mitigating spam without intrusive CAPTCHAs.",
-      databaseData: "Structured attendee intake collecting demographic interests, city preferences, and session expectations into an organized subscriber registry.",
-      apiValidation: "Real-time input validation with accessible feedback states and optimistic submission handling for instant confirmation.",
-      performanceDeployment: "Ultra-lean asset delivery hosted on GitHub Pages with sub-second First Contentful Paint and zero layout shift across mobile viewports."
-    },
-    
-    measurableResult: "Delivered a warm, high-trust digital front door that converts cold visitors into waitlist members, establishing instant emotional resonance and clear expectations for 15-seat intimate sessions.",
-    
-    keyHighlights: [
-      "Distraction-free editorial design language with warm, calming visual palette",
-      "Interactive 'How a Session Works' progressive disclosure module",
-      "Seamless waitlist capture optimized for mobile touchscreens",
-      "Zero layout shift (CLS < 0.01) with sub-second responsive page loads"
+    id: "jagat-turkiya",
+    title: "Jagat Turkiya — Executive Clarity & Mastermind",
+    subtitle: "High-Ticket Clarity Call Funnel & CRM Pipeline",
+    clientStatus: "Delivered Client",
+    category: "delivered",
+    categoryLabel: "High-Ticket Funnel & CRM",
+    image: "assets/projects/jagat-turkiya-hero.jpg",
+    galleryImages: [
+      {
+        src: "assets/projects/jagat-turkiya-hero.jpg",
+        caption: "Executive Clarity Call landing funnel targeting founders and leaders"
+      },
+      {
+        src: "assets/projects/jagat-turkiya-times-sq.jpg",
+        caption: "Authority & Times Square social proof section driving high-ticket clarity call bookings"
+      }
     ],
-    techStack: ["HTML5", "Modern CSS", "JavaScript (ES6+)", "Responsive UX", "Waitlist Conversion", "GitHub Pages"],
-    roleTitle: "Lead Frontend & Experience Architect"
+    shortDesc: "High-ticket executive coaching funnel built to qualify founders and leaders, capture clarity call bookings, and route warm prospects into structured CRM follow-up workflows.",
+    liveUrl: "https://lp.jagatturkiya.com/",
+
+    problemSolved: "High-ticket 1-on-1 and mastermind coaching requires strong executive authority and seamless call-booking workflows so qualified founders don't drop off before speaking with the coach.",
+
+    whatBuilt: "Built the high-ticket Clarity Call conversion funnel with authority proof (Times Square spotlight), integrated lead intake and calendar booking triggers, and structured CRM follow-up routing.",
+
+    role: "CRM Funnel & Automation Specialist",
+    roleScope: "Engineered the clarity call booking flow, prospect qualification path, and CRM/WhatsApp follow-up handoff supporting high-ticket coaching conversions.",
+
+    systemBreakdown: {
+      trafficAds: "Built for paid social & authority traffic targeting executives, founders, and business leaders.",
+      crmPipeline: "Clarity Call intake pipeline separating qualified executive prospects from general inquiries.",
+      automationWorkflows: "Instant booking notifications, pre-call authority nurturing, and reminder workflows.",
+      conversionFlow: "Executive Pain-Point Hero -> Authority Proof -> Book Clarity Call -> High-Ticket Mastermind Pitch."
+    },
+
+    measurableResult: "Delivered a high-trust executive booking funnel connecting authority positioning directly to booked high-ticket clarity calls.",
+
+    keyHighlights: [
+      "High-ticket clarity call booking path tailored for founders and executives",
+      "Authority & Times Square social proof integration lifting booking confidence",
+      "Automated lead capture and pre-call CRM follow-up structure",
+      "Clean conversion path from cold visitor to scheduled strategy call"
+    ],
+    toolsUsed: ["High-Ticket Funnels", "CRM Pipelines", "Booking Automation", "Lead Qualification", "Conversion UX"]
+  },
+  {
+    id: "dahiya-estates",
+    title: "Dahiya Estates — Real Estate Lead & CRM System",
+    subtitle: "High-Ticket Property Inquiry & CRM Pipeline",
+    clientStatus: "Delivered Client",
+    category: "delivered",
+    categoryLabel: "Real Estate CRM & Leads",
+    image: "assets/projects/dahiya-estates.jpg",
+    galleryImages: [
+      {
+        src: "assets/projects/dahiya-estates.jpg",
+        caption: "Dahiya Agro Estates Pvt. Ltd. — Heritage-belt real estate inquiry system across Alwar & Sariska"
+      }
+    ],
+    shortDesc: "Real estate lead generation and CRM inquiry flow for Dahiya Agro Estates—capturing investor inquiries for agricultural land, farmhouses, and plotted developments across Sariska and Alwar.",
+    liveUrl: "https://www.dahiyaestates.com/",
+
+    problemSolved: "High-ticket real estate investments (farmhouses and plotted corridors) require structured inquiry capture and fast sales follow-up so investor leads don't go cold.",
+
+    whatBuilt: "Connected high-trust corridor showcase pages with direct inquiry capture, CRM lead routing, and structured follow-up workflows for site visits and investor consultations.",
+
+    role: "CRM & Lead Generation Specialist",
+    roleScope: "Structured the investor inquiry capture, lead qualification touchpoints, and CRM pipeline routing for high-ticket real estate prospects.",
+
+    systemBreakdown: {
+      trafficAds: "Designed to convert paid real estate ad clicks and direct investor referrals.",
+      crmPipeline: "Corridor-tagged investor inquiry pipeline (Sariska, Alwar, Khairthal, Tatarpur).",
+      automationWorkflows: "Automated inquiry routing and immediate sales team follow-up triggers.",
+      conversionFlow: "Corridor Exploration -> Enquire Now Lead Capture -> CRM Qualification -> Site Visit & Closing."
+    },
+
+    measurableResult: "Delivered a structured real estate lead capture and CRM routing system built for high-ticket land and farmhouse consultations.",
+
+    keyHighlights: [
+      "Direct investor inquiry routing tied to specific real estate corridors",
+      "High-trust presentation built to support high-ticket property consultations",
+      "Structured lead capture preventing missed investor callbacks",
+      "Ready for paid Meta Ads traffic and automated CRM follow-ups"
+    ],
+    toolsUsed: ["Real Estate CRM", "Lead Capture", "Pipeline Routing", "High-Ticket Inquiries", "Meta Ads Ready"]
   },
   {
     id: "apkacoach-vsl",
-    title: "Conflict to Clarity — ApkaCoach",
-    subtitle: "30-Day Family Harmony High-Converting VSL Funnel",
-    category: "funnel",
-    categoryLabel: "High-Conversion VSL",
-    badge: "High-Converting VSL",
-    metricBadge: "1,500+ Enrolled & <2s Lead Sync",
+    title: "ApkaCoach — VSL Funnel System & Lead Sync",
+    subtitle: "VSL Funnel + Automated <2s CRM & WhatsApp Lead Sync",
+    clientStatus: "Delivered Client",
+    category: "delivered",
+    categoryLabel: "VSL Funnel & Lead Sync",
     image: "assets/projects/apkacoach-vsl-funnel.jpg?v=6",
-    shortDesc: "High-converting Video Sales Letter (VSL) landing ecosystem for Jagat Turkiya (15-Year Family Care Expert), engineered for emotional authority, frictionless callback capture, and zero-latency webhook routing.",
+    galleryImages: [
+      {
+        src: "assets/projects/apkacoach-vsl-funnel.jpg?v=6",
+        caption: "ApkaCoach VSL Funnel System connected to instant CRM & WhatsApp lead sync"
+      }
+    ],
+    shortDesc: "VSL funnel system and automated lead sync engine supporting 1,500+ enrolled families—routing callback inquiries into CRM and WhatsApp follow-up flows in under 2 seconds.",
     liveUrl: "https://www.lp.apkacoach.com/",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "High-ticket coaching funnels suffer from 65%+ bounce rates when video buffering delays engagement, trust signals are buried, or emotional skepticism is left unaddressed before asking for consultation bookings.",
-    
-    whatBuilt: "A conversion-optimized VSL funnel with sticky CTA triggers, structured objection handling, 1,500+ family social proof badges, video playback optimization, and an automated lead webhook dispatch engine.",
-    
-    role: "Lead Full-Stack & Conversion Engineer",
-    roleScope: "Designed and coded the entire responsive frontend, media delivery optimization, callback intake pipeline, anti-spam validation, and automated CRM webhook integration.",
-    
-    fullStackDetails: {
-      authSecurity: "Client-side rate limiting and honeypot field validation mitigating spam submissions without requiring intrusive CAPTCHAs.",
-      databaseData: "Structured payload dispatch transferring prospect names, contact numbers, and emotional pain point tags into Google Sheets and advisor CRM.",
-      apiValidation: "Dual-layer phone & email validation with automatic retry logic on network timeouts during high-traffic ad spikes.",
-      performanceDeployment: "Performance-budgeted CSS and vanilla JavaScript resulting in 98+ Mobile PageSpeed score and sub-800ms First Contentful Paint on 4G networks."
+
+    problemSolved: "Paid ad traffic bounced when manual lead exports delayed advisor callbacks by hours.",
+
+    whatBuilt: "Built the VSL lead funnel paired with automated webhook lead sync dispatching prospect details directly into advisor CRM sheets and WhatsApp in under 2 seconds.",
+
+    role: "Funnel & Lead Automation Specialist",
+    roleScope: "Engineered the VSL lead capture pipeline, anti-spam validation, and real-time webhook lead sync for immediate sales follow-up.",
+
+    systemBreakdown: {
+      trafficAds: "Optimized for cold paid social traffic with fast mobile load speed.",
+      crmPipeline: "Instant contact and pain-point sync into back-office advisor tracking.",
+      automationWorkflows: "Webhook automation cutting lead handoff latency from hours to under 2 seconds.",
+      conversionFlow: "VSL Watch -> Callback Intake -> Instant CRM/WhatsApp Sync -> Program Enrollment."
     },
-    
-    measurableResult: "Successfully supported the enrollment of over 1,500+ families. Reduced lead handoff latency from hours to under 2 seconds, ensuring immediate advisor follow-up and maximizing campaign return on ad spend (ROAS).",
-    
+
+    measurableResult: "Supported 1,500+ enrolled families with <2s automated lead sync from ad landing page to advisor follow-up.",
+
     keyHighlights: [
-      "Psychology-anchored visual narrative converting skeptical cold traffic",
-      "Social proof architecture showcasing 1,500+ families and 4.9-star reviews",
-      "Automated lead sync routing inquiries into advisor WhatsApp & CRM in real-time",
-      "Sub-second load times resilient to high concurrent ad traffic bursts"
+      "VSL funnel engineered for paid ad lead conversion",
+      "Sub-2-second webhook lead sync into advisor CRM and WhatsApp",
+      "Dual-layer validation eliminating spam and dropped inquiries",
+      "Supported 1,500+ enrolled families"
     ],
-    techStack: ["HTML5", "Modern CSS", "JavaScript (ES6+)", "CRM Webhooks", "CRO Architecture", "Performance Optimization"],
-    roleTitle: "Lead Funnel & CRO Engineer"
+    toolsUsed: ["VSL Funnels", "Lead Sync", "Webhooks", "CRM Routing", "WhatsApp Follow-Up"]
   },
   {
-    id: "aura-qc-analytics",
-    title: "AURA — Laboratory QC Analytics",
-    subtitle: "AI Decision Support Platform for Biotech & Pharma",
-    category: "fullstack",
-    categoryLabel: "Full-Stack SaaS",
-    badge: "Enterprise Analytics",
-    metricBadge: "65% Faster QC Auditing",
-    image: "assets/projects/aura-qc-analytics.jpg?v=6",
-    shortDesc: "Industrial-grade quality control intelligence platform featuring real-time statistical process control (SPC) charts, automated Nelson rules anomaly detection, and batch risk scoring.",
-    liveUrl: "https://aplqc-sv8o-ecru.vercel.app?_vercel_share=77KtYpufOZdNuKcNhOYbtT5VJ3jSymez",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "Pharma and biotech testing laboratories face critical risks when manual Excel spreadsheets are used for batch validation. Delayed detection of out-of-control statistical variations leads to costly batch quarantines and regulatory compliance audit failures.",
-    
-    whatBuilt: "A high-performance laboratory intelligence platform implementing Shewhart control charts, automated Nelson Rules evaluation, dynamic batch risk indices, and instant executive audit reports.",
-    
-    role: "Full-Stack Systems Engineer",
-    roleScope: "Engineered statistical computation pipelines, TypeScript state architecture, interactive charting visualizations, and laboratory risk metric dashboards.",
-    
-    fullStackDetails: {
-      authSecurity: "Enterprise-ready role separation separating Analyst data entry from Supervisor batch approval workflows.",
-      databaseData: "Strictly typed multi-parameter batch datasets with historical calibration runs and deviation log indexing.",
-      apiValidation: "Algorithmic validation engine calculating Mean, Standard Deviation, UCL (Upper Control Limit), and LCL (Lower Control Limit) with automated violation triggers.",
-      performanceDeployment: "Optimized Vite + React bundle with memoized charting components maintaining 60 FPS rendering across high-density laboratory time-series data."
-    },
-    
-    measurableResult: "Replaced manual spreadsheet charting with real-time outlier detection. Decreased batch audit preparation time by 65% and eliminated human calculation errors in Nelson rules compliance reporting.",
-    
-    keyHighlights: [
-      "Real-time Statistical Process Control (SPC) with automated Nelson Rules 1-8 checking",
-      "Dynamic batch risk scoring matrix with instant root-cause recommendations",
-      "High-density interactive trend and deviation charts with 60 FPS responsiveness",
-      "Executive compliance dashboard tailored for laboratory quality directors"
+    id: "financial-fitness-admin",
+    title: "FinFit — Advisor Lead Pipeline CRM",
+    subtitle: "Back-Office Lead Pipeline & Stage Management",
+    clientStatus: "Delivered Client",
+    category: "crm",
+    categoryLabel: "CRM Pipeline System",
+    image: "assets/projects/financial-fitness-admin.jpg?v=6",
+    galleryImages: [
+      {
+        src: "assets/projects/financial-fitness-admin.jpg?v=6",
+        caption: "FinFit back-office CRM dashboard tracking live leads, risk scores, and pipeline stages"
+      }
     ],
-    techStack: ["React", "TypeScript", "Tailwind CSS", "Statistical Algorithms", "Vite", "Data Visualization"],
-    roleTitle: "Full-Stack Systems Engineer"
+    shortDesc: "Custom CRM pipeline system enabling financial advisors to track incoming leads in real time, inspect pre-qualified prospect data, and move opportunities from New to Closed.",
+    liveUrl: "https://www.finfit.apkacoach.com/adm",
+
+    problemSolved: "Advisors lost track of leads across scattered emails and spreadsheets, slowing down consultation prep and follow-ups.",
+
+    whatBuilt: "Built a centralized CRM pipeline dashboard with live lead feed, automated qualification scoring, and atomic stage tracking (New -> Contacted -> Scheduled -> Closed).",
+
+    role: "CRM Systems Developer",
+    roleScope: "Designed and implemented the CRM lead pipeline, stage progression controls, and real-time lead inspection workflow.",
+
+    systemBreakdown: {
+      trafficAds: "Receives pre-qualified leads automatically from the FinFit intake funnel.",
+      crmPipeline: "4-stage advisor pipeline (New -> Contacted -> Scheduled -> Closed) with risk badging.",
+      automationWorkflows: "Instant lead sync and automated financial deficit scoring before discovery calls.",
+      conversionFlow: "Automated Intake -> CRM Lead Feed -> Discovery Call -> Advisory Conversion."
+    },
+
+    measurableResult: "Centralized 100% of incoming leads into one pipeline and reduced advisor call-prep time from 20 minutes to under 60 seconds.",
+
+    keyHighlights: [
+      "Real-time incoming lead feed with automated qualification scoring",
+      "Pipeline stage management (New, Contacted, Scheduled, Closed)",
+      "Eliminated manual spreadsheets across the advisory team",
+      "Cut consultation prep time from 20 minutes to <60 seconds"
+    ],
+    toolsUsed: ["CRM Pipelines", "Lead Management", "REST APIs", "React", "TypeScript"]
   },
   {
-    id: "somatic-jaya",
-    title: "Somatic Jaya — Stress Recovery Reset",
-    subtitle: "5-Week Nervous-System Biology Reset for Leaders",
-    category: "funnel",
-    categoryLabel: "Wellness Funnel & CRO",
-    badge: "Live Client Build",
-    metricBadge: "500+ Corporate Executives",
-    image: "assets/projects/somatic-jaya-reset.jpg?v=6",
-    shortDesc: "Science-backed wellness reset portal for corporate professionals and executives, featuring interactive 5-week curriculum milestones, video breakdown, and biological stress assessments.",
-    liveUrl: "https://kumaruxie.github.io/Somaticjaya/",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "Burnt-out corporate executives and founders are skeptical of generic wellness trends. They require clear biological explanations of sympathetic vs parasympathetic nervous system states before committing to a 5-week transformation program.",
-    
-    whatBuilt: "An authoritative, conversion-optimized portal breaking down biological survival vs sustainable energy states, an interactive 5-week curriculum roadmap, embedded video explanations, and seamless enrollment triggers.",
-    
-    role: "Full-Stack Funnel Developer",
-    roleScope: "Authored end-to-end responsive UI, interactive curriculum accordion, high-contrast typography hierarchy, and conversion-focused enrollment pathways.",
-    
-    fullStackDetails: {
-      authSecurity: "Sanitized contact capture with direct WhatsApp API routing ensuring zero unauthorized data leaks.",
-      databaseData: "Structured client intake metadata categorizing burnout severity and executive scheduling availability.",
-      apiValidation: "Cross-browser compatible JavaScript event handlers ensuring zero interaction lag on both iOS Safari and Android Chrome.",
-      performanceDeployment: "Ultra-lean static asset footprint with zero heavy external runtime dependencies, scoring 99 on Google Lighthouse performance."
-    },
-    
-    measurableResult: "Successfully positioned the methodology across 500+ corporate professionals, establishing immediate scientific credibility and accelerating program application velocity.",
-    
-    keyHighlights: [
-      "Psychology-anchored narrative with verifiable social proof from 500+ leaders",
-      "Interactive 5-week nervous-system curriculum explorer with zero layout shift",
-      "Integrated biological video analysis player with responsive aspect ratios",
-      "Sub-second load times optimized for mobile LinkedIn traffic"
+    id: "financial-fitness-app",
+    title: "FinFit — Automated Client Intake & CRM Dispatch",
+    subtitle: "5-Stage Lead Qualification Funnel",
+    clientStatus: "Delivered Client",
+    category: "crm",
+    categoryLabel: "Lead Qualification & Sync",
+    image: "assets/projects/financial-fitness-app.jpg?v=6",
+    galleryImages: [
+      {
+        src: "assets/projects/financial-fitness-app.jpg?v=6",
+        caption: "FinFit 5-stage client intake funnel dispatching scored leads into the CRM pipeline"
+      }
     ],
-    techStack: ["HTML5", "Modern CSS", "JavaScript", "CRO Architecture", "Responsive Systems"],
-    roleTitle: "Full-Stack Funnel Developer"
+    shortDesc: "Interactive 5-stage lead qualification funnel that automates client intake and dispatches pre-scored prospect profiles straight into the FinFit CRM pipeline.",
+    liveUrl: "https://www.finfit.apkacoach.com/",
+
+    problemSolved: "Prospects abandoned manual 45-minute intake spreadsheets (70%+ drop-off), leaving advisors without qualified lead data.",
+
+    whatBuilt: "Built a 5-stage interactive qualification funnel that computes client health scores automatically and dispatches complete lead profiles to the CRM via webhooks.",
+
+    role: "Automation & Funnel Developer",
+    roleScope: "Built the progressive qualification flow, automated scoring logic, and webhook dispatch into the advisor CRM pipeline.",
+
+    systemBreakdown: {
+      trafficAds: "Converts cold advisory prospects via interactive self-assessment.",
+      crmPipeline: "Dispatches structured prospect scores directly into the FinFit CRM.",
+      automationWorkflows: "Automated REST webhook handoff with input validation.",
+      conversionFlow: "5-Step Assessment -> Automated Health Score -> CRM Dispatch -> Advisor Call."
+    },
+
+    measurableResult: "Automated 100% of manual 45-minute client intake and cut prospect drop-off by over 50%.",
+
+    keyHighlights: [
+      "Replaced manual 45-minute intake forms with 5-stage automated qualification",
+      "Automatic financial health scoring before advisor calls",
+      "Direct webhook dispatch into the FinFit CRM pipeline",
+      "Reduced prospect onboarding drop-off by 50%+"
+    ],
+    toolsUsed: ["Lead Qualification", "Webhook Sync", "CRM Integration", "React", "REST APIs"]
   },
   {
-    id: "financial-services-corp",
-    title: "Financial Return Services",
-    subtitle: "Corporate Tax, ITR & GST Compliance Agency Portal",
-    category: "booking",
-    categoryLabel: "Client Portals & Agency",
-    badge: "Agency Portal",
-    metricBadge: "1-Click WhatsApp Lead Routing",
-    image: "assets/projects/financial-services-corp.jpg?v=6",
-    shortDesc: "Corporate compliance agency portal featuring categorized tax service catalogs (ITR Filing, GST Compliance, Balance Sheet Prep, EPFO/ESIC) and 1-click consultation routing.",
-    liveUrl: "https://kumaruxie.github.io/financial-servces/",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "Businesses and MSMEs incur steep government penalties for missing tax compliance deadlines, yet struggle with opaque accounting agencies lacking transparent service catalogs or fast response times.",
-    
-    whatBuilt: "A corporate-grade financial services portal with service breakdown cards, compliance urgency banners, transparent fee structures, and instant WhatsApp consultation booking.",
-    
-    role: "Web Developer & Conversion Architect",
-    roleScope: "Architected the service catalog structure, corporate typography system, SEO meta tags, and automated consultation routing.",
-    
-    fullStackDetails: {
-      authSecurity: "Static security headers and client-side sanitization on all lead contact touchpoints.",
-      databaseData: "Catalog data architecture categorizing corporate filings, GST returns, and corporate payroll regulations.",
-      apiValidation: "Dynamic URL parameter encoding for pre-filled WhatsApp consultation inquiries based on clicked service.",
-      performanceDeployment: "Static HTML/CSS architecture delivering zero cold starts and instant CDN delivery worldwide."
-    },
-    
-    measurableResult: "Converted passive organic visitors into direct inbound WhatsApp consultations with zero drop-off, providing business owners with instantaneous advisor access.",
-    
-    keyHighlights: [
-      "Categorized corporate compliance catalog (ITR, GST, Udhyam, EPFO/ESIC)",
-      "Instant 1-click consultation routing with pre-populated service context",
-      "Trust-first corporate branding, transparency metrics, and responsive layout",
-      "Lightweight, SEO-optimized static web architecture"
+    id: "ghl-meta-ads-proof",
+    title: "GoHighLevel & Meta Ads Operations",
+    subtitle: "ZinoCRM Workflows & Meta Ads Manager Execution",
+    clientStatus: "Systems Proof",
+    category: "ongoing",
+    categoryLabel: "GHL & Meta Ads",
+    image: "assets/projects/ghl-zinocrm-workflows.jpg",
+    galleryImages: [
+      {
+        src: "assets/projects/ghl-zinocrm-workflows.jpg",
+        caption: "ZinoCRM (GoHighLevel) Workflows: MA | WEBINAR (411 total enrolled, 36 active) & Webinar confirmed (132 enrolled)"
+      },
+      {
+        src: "assets/projects/meta-ads-brit-english.jpg",
+        caption: "Meta Ads Manager: 391 Leads generated at ₹9.82 Cost Per Lead across 64,609 impressions"
+      }
     ],
-    techStack: ["HTML5", "Modern CSS", "JavaScript", "Corporate Architecture", "Lead Gen"],
-    roleTitle: "Full-Stack Web Developer"
-  },
-  {
-    id: "live-your-blueprint",
-    title: "Live Your Blueprint — Human Design",
-    subtitle: "21-Day Structural Self-Discovery Course Portal",
-    category: "booking",
-    categoryLabel: "Course & Cohort Portal",
-    badge: "Course Portal",
-    metricBadge: "Zero Layout Shift UX",
-    image: "assets/projects/human-design-blueprint.jpg?v=6",
-    shortDesc: "Interactive 21-day cohort discovery portal and curriculum explorer with dynamic module breakdowns, student testimonials, and multi-tier course enrollment for Human Design practitioners.",
-    liveUrl: "https://kumaruxie.github.io/another-client-repo/",
-    
-    // Structured Case Study Breakdown
-    problemSolved: "Course creators lose prospective students when complex 21-day curriculum timelines and daily transformations are hidden behind dense, unengaging blocks of static text.",
-    
-    whatBuilt: "An interactive curriculum visualizer with progressive disclosure module accordions, life alignment comparison cards, video overview integration, and multi-tier enrollment checkout triggers.",
-    
-    role: "Full-Stack Portal Engineer",
-    roleScope: "Developed the curriculum accordion state machine, comparison visualizers, responsive mobile layout, and enrollment CTA pathways.",
-    
-    fullStackDetails: {
-      authSecurity: "Secure external enrollment checkout links with referrer tracking and integrity verification.",
-      databaseData: "Modular curriculum JSON structure allowing frictionless updates to course modules, homework, and weekly themes.",
-      apiValidation: "Smooth programmatic scroll and state accordion toggling with accessible ARIA attributes.",
-      performanceDeployment: "Sub-50ms interaction response times with pure CSS animations and minimal DOM overhead."
+    shortDesc: "Inside look at GoHighLevel (ZinoCRM) workflow automation and Meta Ads Manager campaign execution powering daily lead generation, WhatsApp follow-ups, and webinar confirmations.",
+    liveUrl: "",
+
+    problemSolved: "Running Meta Ads without connected CRM workflows causes leads to go uncontacted and webinar show-up rates to collapse.",
+
+    whatBuilt: "Configured and operate GoHighLevel (ZinoCRM) sub-accounts alongside Meta Ads Manager—automating lead capture, WhatsApp (WAGHL) messaging, webinar confirmation sequences, and opportunity tracking.",
+
+    role: "CRM & Meta Ads Manager",
+    roleScope: "Daily management of Meta Ads campaigns (budgeting, CPL optimization, lead campaigns) and GoHighLevel CRM workflows, calendars, and WhatsApp automations.",
+
+    systemBreakdown: {
+      trafficAds: "Meta Ads Manager campaigns generating 391 leads at ₹9.82/lead (64,609 impressions, 40,972 reach).",
+      crmPipeline: "ZinoCRM (GoHighLevel) sub-account managing Contacts, Opportunities, Calendars, and Funnels.",
+      automationWorkflows: "Active published workflows: MA | WEBINAR (411 enrolled) and Webinar confirmed (132 enrolled) + WhatsApp (WAGHL).",
+      conversionFlow: "Meta Lead Ad / Funnel -> GHL Workflow Trigger -> WhatsApp & Email Follow-Up -> Webinar / High-Ticket Call."
     },
-    
-    measurableResult: "Significantly enhanced student engagement during cohort launches with intuitive day-by-day curriculum exploration and zero layout shift.",
-    
+
+    measurableResult: "411+ leads enrolled in automated GHL webinar workflows and 391 Meta Ads leads generated at ₹9.82 CPL.",
+
     keyHighlights: [
-      "Structured 21-day step-by-step interactive curriculum viewer",
-      "Visual alignment vs mis-alignment life comparison cards",
-      "Multi-tier cohort enrollment and instant booking flows",
-      "Mobile-optimized accordion modules with zero layout shift"
+      "GoHighLevel (ZinoCRM) automation workflows with 411+ enrolled contacts",
+      "Meta Ads Manager lead generation at ₹9.82 cost per lead",
+      "WhatsApp (WAGHL) automated reminders and confirmation sequences",
+      "Unified tracking across Contacts, Opportunities, and Calendars"
     ],
-    techStack: ["HTML5", "CSS3 Custom Properties", "JavaScript", "Course Portal Architecture"],
-    roleTitle: "Full-Stack Portal Engineer"
+    toolsUsed: ["GoHighLevel (ZinoCRM)", "Meta Ads Manager", "WhatsApp (WAGHL)", "Workflow Automation", "Lead Nurturing"]
   }
 ];
 
-if (typeof module !== 'undefined' && module.exports) {
+if (typeof module !== "undefined" && module.exports) {
   module.exports = { portfolioProjects };
 }

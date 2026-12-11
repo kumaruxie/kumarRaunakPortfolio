@@ -24,7 +24,7 @@
       const name = form.querySelector("#client-name")?.value.trim() || "";
       const email = form.querySelector("#client-email")?.value.trim() || "";
       const phone = form.querySelector("#client-phone")?.value.trim() || "";
-      const projectType = form.querySelector("#project-type")?.value || "full stack web app";
+      const projectType = form.querySelector("#project-type")?.value || "ghl crm automation";
       const message = form.querySelector("#client-message")?.value.trim() || "";
       const submitBtn = form.querySelector("#submit-btn");
 
